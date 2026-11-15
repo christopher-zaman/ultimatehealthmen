@@ -163,6 +163,54 @@ export const treatments = [
 
   {
     slug: "testosterone-replacement-therapy",
+    seoTitle: "Testosterone Replacement Therapy in Winter Haven, FL",
+    seoDescription:
+    "Explore low testosterone testing and TRT in Winter Haven, FL. Personalized men's hormone evaluations at Ultimate Health Men. Call 352-901-6582.",
+    // TRT FAQ's
+    faqTitle: "Common questions about testosterone replacement therapy",
+    faqs: [
+      {
+        question: "What testosterone level is considered low?",
+        answer:
+          "The American Urological Association considers a total testosterone level below 300 ng/dL a reasonable threshold supporting a diagnosis of testosterone deficiency. However, diagnosis requires more than one laboratory result. Symptoms, medical history, and repeat early-morning testosterone testing are important.",
+      },
+      {
+        question: "How is low testosterone diagnosed?",
+        answer:
+          "Low testosterone is generally diagnosed using symptoms and at least two separate early-morning testosterone measurements. Additional testing may help identify the underlying cause. At Ultimate Health Men in Winter Haven, we evaluate symptoms, review laboratory results, and discuss appropriate next steps.",
+      },
+      {
+        question: "Can testosterone replacement therapy help erectile dysfunction?",
+        answer:
+          "Low testosterone can contribute to reduced sexual desire and may play a role in erectile dysfunction. However, ED can also be caused by diabetes, high blood pressure, circulation problems, medications, and other conditions. Testosterone therapy is not a guaranteed treatment for erectile dysfunction, and a medical evaluation is important.",
+      },
+      {
+        question: "Will testosterone replacement therapy affect my fertility?",
+        answer:
+          "Testosterone replacement therapy can reduce sperm production and may significantly affect fertility. Men who are planning to have children should discuss their reproductive goals with their healthcare provider before beginning treatment. Alternative approaches may be considered when fertility preservation is important.",
+      },
+      {
+        question: "Is testosterone replacement therapy safe?",
+        answer:
+          "TRT can be appropriate for men with confirmed testosterone deficiency, but treatment requires medical supervision. Potential risks include increased red blood cell counts, acne, reduced fertility, and other adverse effects. Certain medical conditions may make treatment inappropriate. Regular follow-up and laboratory monitoring are important.",
+      },
+      {
+        question: "How long does testosterone replacement therapy take to work?",
+        answer:
+          "Treatment response varies. Some men notice changes in sexual symptoms within several weeks, while changes in muscle mass or body composition may take several months. Results depend on the underlying diagnosis, treatment response, and overall health.",
+      },
+      {
+        question: "Do all men over 40 need testosterone replacement therapy?",
+        answer:
+          "No. Testosterone levels can decline with age, but aging alone is not a reason to prescribe testosterone. Men experiencing fatigue, reduced libido, or other concerning symptoms should receive an evaluation to determine whether low testosterone or another medical condition may be responsible.",
+      },
+      {
+        question: "Where can I receive testosterone replacement therapy in Winter Haven, Florida?",
+        answer:
+          "Ultimate Health Men provides testosterone evaluations and medically supervised TRT in Winter Haven, Florida. Our clinic is located at 175 Avenue A NW, Suite 2, and serves men throughout Winter Haven and surrounding Polk County communities. Call 352-901-6582 to schedule an evaluation.",
+      },
+    ],
+
     title: "Testosterone Replacement Therapy",
     category: "Hormone Optimization",
     serviceSlug: "hormone-optimization",

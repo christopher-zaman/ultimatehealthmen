@@ -7,6 +7,7 @@ import TreatmentHero from "../components/treatment/TreatmentHero";
 import TreatmentOverview from "../components/treatment/TreatmentOverview";
 import TreatmentBenefits from "../components/treatment/TreatmentBenefits";
 import TreatmentExpectations from "../components/treatment/TreatmentExpectations";
+import TreatmentFAQ from "../components/treatment/TreatmentFAQ";
 import TreatmentCTA from "../components/treatment/TreatmentCTA";
 import TreatmentContactSection from "../components/treatment/TreatmentContactSection";
 import HormoneEvaluationCallout from "../components/seo/HormoneEvaluationCallout";
@@ -52,8 +53,8 @@ function TreatmentPage() {
   return (
     <>
       <SEO
-        title={`${treatment.title} | ${SITE_NAME}`}
-        description={treatment.intro}
+        title={`${treatment.seoTitle ?? treatment.title} | ${SITE_NAME}`}
+        description={treatment.seoDescription ?? treatment.intro}
         canonical={`${SITE_URL}/treatment/${treatment.slug}`}
         structuredData={structuredData}
       />
@@ -68,6 +69,7 @@ function TreatmentPage() {
         }
         <TreatmentBenefits treatment={treatment} />
         <TreatmentExpectations />
+        <TreatmentFAQ title={treatment.faqTitle} faqs={treatment.faqs} />
         <TreatmentCTA treatment={treatment} />
         <TreatmentContactSection treatment={treatment} />
       </main>
