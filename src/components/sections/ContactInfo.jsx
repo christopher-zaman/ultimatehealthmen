@@ -34,10 +34,24 @@ const contactItems = [
     href: siteInfo.emailHref,
   },
   {
-    label: "Hours",
-    icon: Clock,
-    content: "By appointment",
-  },
+  label: "Hours",
+  icon: Clock,
+  content: (
+    <span className="block space-y-2">
+      {siteInfo.hours.map(({ days, display }) => (
+        <span key={days} className="block">
+          <span className="font-semibold">
+            {days}:
+          </span>{" "}
+          {display}
+        </span>
+      ))}
+      <span className="block text-sm font-normal">
+        By appointment
+      </span>
+    </span>
+  ),
+},
 ];
 
 function ContactInfo() {

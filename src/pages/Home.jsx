@@ -13,6 +13,8 @@ import AnimatedSection from "../components/ui/AnimatedSection";
 import SEO from "../components/seo/SEO";
 import { siteInfo } from "../data/siteInfo";
 import BirdeyeReviews from "../components/sections/BirdeyeReviews";
+import WomensHormoneCare from "../components/sections/WomensHormoneCare";
+
 import {
   SITE_URL,
   SITE_NAME,
@@ -79,6 +81,11 @@ function Home() {
 
       <AnimatedSection delay={0.05}>
         <Treatments />
+      </AnimatedSection>
+
+      {/* Women's Hormone Care */}
+      <AnimatedSection delay={0.05}>
+        <WomensHormoneCare />
       </AnimatedSection>
 
       <AnimatedSection delay={0.05}>

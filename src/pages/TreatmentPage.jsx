@@ -11,6 +11,8 @@ import TreatmentFAQ from "../components/treatment/TreatmentFAQ";
 import TreatmentCTA from "../components/treatment/TreatmentCTA";
 import TreatmentContactSection from "../components/treatment/TreatmentContactSection";
 import HormoneEvaluationCallout from "../components/seo/HormoneEvaluationCallout";
+import TreatmentPricing from "../components/sections/TreatmentPricing";
+import { treatmentPricing } from "../data/treatmentPricing";
 
 function TreatmentPage() {
   const { slug } = useParams();
@@ -69,6 +71,15 @@ function TreatmentPage() {
         }
         <TreatmentBenefits treatment={treatment} />
         <TreatmentExpectations />
+        {/* Individual treatment pricing */}
+        {["semaglutide", "tirzepatide"].includes(treatment.slug) && (
+          <TreatmentPricing
+            title="Treatment Pricing"
+            items={treatmentPricing.weightManagement.filter(
+              (item) => item.id === treatment.slug
+            )}
+          />
+        )}
         <TreatmentFAQ title={treatment.faqTitle} faqs={treatment.faqs} />
         <TreatmentCTA treatment={treatment} />
         <TreatmentContactSection treatment={treatment} />

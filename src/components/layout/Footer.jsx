@@ -33,14 +33,13 @@ function Footer() {
             <p className="text-xs font-bold uppercase tracking-[0.22em] text-white/70">
               Hours
             </p>
-
             <ul className="mt-3 space-y-2 text-white/75">
-              <li>Monday – Wednesday: 8:30 AM – 5:00 PM</li>
-              <li>Thursday: 8:30 AM – 6:00 PM</li>
-              <li>Friday: 8:30 AM – 12:00 PM</li>
-              <li>Saturday: 8:30 AM – 12:00 PM</li>
-              <li>Sunday: Closed</li>
-            </ul>
+            {siteInfo.hours.map(({ days, display }) => (
+              <li key={days}>
+                {days}: {display}
+              </li>
+            ))}
+          </ul>
           </div>
         </div>
 

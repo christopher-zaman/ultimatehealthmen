@@ -16,6 +16,9 @@ import ServiceProcess from "../components/service/ServiceProcess";
 import ServiceFAQ from "../components/service/ServiceFAQ";
 import ServiceCTA from "../components/service/ServiceCTA";
 import HormoneEvaluationCallout from "../components/seo/HormoneEvaluationCallout";
+import TreatmentPricing from "../components/sections/TreatmentPricing";
+import WomensHormoneCare from "../components/sections/WomensHormoneCare";
+import { treatmentPricing } from "../data/treatmentPricing";
 
 export default function ServicePage() {
   const { slug } = useParams();
@@ -144,6 +147,26 @@ export default function ServicePage() {
             </p>
           </div>
         </section>
+
+        {/* Hormone care and pricing */}
+        {service.slug === "hormone-optimization" && (
+          <>
+            <WomensHormoneCare />
+
+            <TreatmentPricing
+              title="Hormone Therapy Pricing"
+              items={treatmentPricing.hormones}
+            />
+          </>
+        )}
+
+        {/* Weight management pricing */}
+        {service.slug === "weight-management" && (
+          <TreatmentPricing
+            title="Medical Weight Management Pricing"
+            items={treatmentPricing.weightManagement}
+          />
+        )}
 
         <ServiceFAQ service={service} />
 

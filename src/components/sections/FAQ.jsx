@@ -1,5 +1,6 @@
 import { useState } from "react";
 import SectionHeading from "../ui/SectionHeading";
+import { siteInfo } from "../../data/siteInfo";
 
 const faqs = [
   {
@@ -15,7 +16,7 @@ const faqs = [
   {
     question: "Do you take insurance?",
     answer:
-      "Direct Primary Care is typically separate from insurance. This allows care to be more personal, direct, and less rushed.",
+      `No. Ultimate Health Men does not accept insurance. Our Direct Primary Care membership is available for a flat monthly fee of $${siteInfo.membershipPrice}.`,
   },
   {
     question: "Is care confidential?",

@@ -1,6 +1,6 @@
 export const siteInfo = {
   name: "Ultimate Health Men",
-
+  membershipPrice: 99,
   phone: "(352) 901-6582",
   phoneRaw: "3529016582",
   phoneHref: "tel:3529016582",
@@ -26,44 +26,44 @@ export const siteInfo = {
   ],
 
   hours: [
-    {
-      days: "Monday – Wednesday",
-      display: "8:30 AM – 5:00 PM",
-    },
-    {
-      days: "Thursday",
-      display: "8:30 AM – 6:00 PM",
-    },
-    {
-      days: "Friday – Saturday",
-      display: "8:30 AM – 12:00 PM",
-    },
-    {
-      days: "Sunday",
-      display: "Closed",
-    },
-  ],
+  {
+    days: "Monday – Wednesday",
+    display: "8:30 AM – 5:00 PM",
+  },
+  {
+    days: "Thursday",
+    display: "8:30 AM – 6:00 PM",
+  },
+  {
+    days: "Friday",
+    display: "8:30 AM – 12:00 PM",
+  },
+  {
+    days: "Saturday – Sunday",
+    display: "Closed",
+  },
+],
 
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday"],
-      opens: "08:30",
-      closes: "17:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Thursday"],
-      opens: "08:30",
-      closes: "18:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Friday", "Saturday"],
-      opens: "08:30",
-      closes: "12:00",
-    },
-  ],
+openingHoursSpecification: [
+  {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday"],
+    opens: "08:30",
+    closes: "17:00",
+  },
+  {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Thursday"],
+    opens: "08:30",
+    closes: "18:00",
+  },
+  {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Friday"],
+    opens: "08:30",
+    closes: "12:00",
+  },
+],
 
   get fullAddress() {
     return `${this.address.street}, ${this.address.city}, ${this.address.state} ${this.address.zip}`;

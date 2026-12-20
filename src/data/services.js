@@ -22,7 +22,7 @@ export const services = {
           "Unlimited office visits",
           "Telehealth visits",
           "Basic labs included",
-          "No insurance required",
+          "No insurance accepted",
         ],
       },
     ],

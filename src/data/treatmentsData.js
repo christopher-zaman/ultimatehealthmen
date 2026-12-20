@@ -632,9 +632,9 @@ export const treatments = [
           "Use remote visits when appropriate for convenient follow-up and ongoing care.",
       },
       {
-        title: "No insurance required",
+        title: "No insurance accepted",
         description:
-          "Access the membership-based care model without billing routine visits through insurance.",
+          "Ultimate Health Men offers Direct Primary Care through a flat monthly membership paid directly to the practice.",
       },
     ],
   },
