@@ -5,7 +5,7 @@ import RevealCard from "../ui/RevealCard";
 import { siteInfo } from "../../data/siteInfo";
 
 const membershipHighlights = [
-  "One straightforward monthly price",
+  "Basic labs included",
   "Direct Primary Care membership",
   "No insurance accepted",
 ];
